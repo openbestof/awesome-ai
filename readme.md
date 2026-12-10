@@ -24,6 +24,7 @@ A curated list of awesome AI tools, frameworks, api, software and resources.
 ## AI API
 | Icon | Name | Description | Repos |
 |------|------|-------------|-------|
+| [Muart API](https://muart.ai/models) | Unified multimodal AI API gateway and stateless MCP server for image, video, and audio generation. |
 | <img src="https://ai.openbestof.com/images/tools/huggingface_icon.webp" width="30" height="30"> | [HuggingFace](https://github.com/huggingface/transformers) | HugginFace is a collaboration platform allowing to host and collaborate on unlimited models, datasets and applications. | ![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/transformers) |
 | <img src="https://ai.openbestof.com/images/tools/civitai_icon.webp" width="30" height="30"> | [CivitAI](https://github.com/civitai/civitai) | Explore thousands of high-quality Stable Diffusion models, share your AI-generated art, and engage with a vibrant community of creators. | ![GitHub Repo stars](https://img.shields.io/github/stars/civitai/civitai) |
 | <img src="https://ai.openbestof.com/images/tools/mistral-ai_icon.webp" width="30" height="30"> | [Mistral AI](https://github.com/mistralai/mistral-src) | Open and portable generative AI for devs and businesses. | ![GitHub Repo stars](https://img.shields.io/github/stars/mistralai/mistral-src) |
