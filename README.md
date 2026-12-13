@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-172-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-178-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,9 +16,9 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（40）
+- 🛠️ [Develop Tool](#develop-tool)（42）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（83）
+- 🎁 [Other](#other)（87）
 - 🔍 [Search](#search)（8）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -62,7 +62,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(40)
+## 🛠️ Develop Tool(42)
 
 > 面向开发者的效率工具
 
@@ -75,6 +75,7 @@
 | [aicommits](https://github.com/Nutlope/aicommits) |  |
 | [Aident Loadout](https://aident.ai) | Aident AI |
 | [Apidly](https://apidly.com) | Apidly |
+| [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) | AutoCat |
 | [Better Agent](https://github.com/ofekron/better-agent) |  |
 | [CloudGPU](https://cloudgpu.app) | CloudGPU |
 | [CoderPlan](https://coderplan.ai) | CoderPlan |
@@ -104,6 +105,7 @@
 | [SoloPup Memory (public beta)](https://github.com/OakcoderX/solopup-memory) | OakcoderX |
 | [System One API](https://system-one.dev/en) | System One |
 | [Tale](https://github.com/tale-project/tale) | Tale |
+| [Vibe Dive](https://vibedive.trappist.app) | Trappist |
 | [ViralForge](https://github.com/fendouai/ViralForge) |  |
 | [Xquik](https://docs.xquik.com/) | Xquik |
 | [YingTu](https://yingtu.ai/en) | YingTu |
@@ -121,7 +123,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(83)
+## 🎁 Other(87)
 
 > 其他实用 AI 服务
 
@@ -170,12 +172,14 @@
 | [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) | Improvado |
 | [InnerCanvas](https://innercanvas.app) | InnerCanvas |
 | [kdpbook.io](https://kdpbook.io) | Arsène Huot |
+| [Klarr](https://www.klarr.net/en) | EDIREF |
 | [Kleo AI](https://kleooai.com) | Kleo AI |
 | [LyricFast](https://lyricfast.com/) | Cody |
 | [Magic Hour](https://magichour.ai/) | Magic Hour |
 | [MeetNewAI](https://meetnewai.com/) | Kai |
 | [MimikFlow](https://mimikflow.com) | DanMind SASU |
 | [Motion Transfer](https://motiontransfer.app/) | Motion Transfer |
+| [Mubert](https://mubert.ai) | Mubert |
 | [NeuPortal](https://neuportal.ai) | NeuPortal |
 | [NeverApply](https://neverapply.co) |  |
 | [objekto.io](https://objekto.io/en) | Arsène Huot |
@@ -198,6 +202,7 @@
 | [StudyArena](https://studyarena.com) |  |
 | [TattooTryOn](https://tattootryon.app/) | Harry Fu |
 | [Telo](https://telo.blynkai.app/) | BlynkAI |
+| [TinyMusic](https://tinymusic.ai) | TinyMusic |
 | [Tudo](https://blynkai.app/tudo/) | BlynkAI |
 | [Twistavo](https://twistavo.com/) | AZERIA IT |
 | [Vaneform](https://vaneform.com/) | Kai |
@@ -206,6 +211,7 @@
 | [VideoTranslator AI](https://videotranslatorai.com) | VideoTranslator AI |
 | [Vidmoat](https://www.vidmoat.com) | Buzz Innovations Ltd |
 | [Vidney](https://vidney.ai/) |  |
+| [VocalMe](https://vocalme.app) | VocalMe |
 | [Watch YouTube Highlights](https://funcove.dev/watchhighlights/) | FunCove |
 | [Wavegrain](https://wavegrain.com/) | Wavegrain |
 | [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) |  |
