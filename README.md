@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-181-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-183-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（44）
+- 🛠️ [Develop Tool](#develop-tool)（46）
 - 🏠 [Local](#local)（3）
 - 🎁 [Other](#other)（88）
 - 🔍 [Search](#search)（8）
@@ -62,7 +62,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(44)
+## 🛠️ Develop Tool(46)
 
 > 面向开发者的效率工具
 
@@ -86,8 +86,10 @@
 | [Dex Liquidity Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/dex-liquidity-research-mcp) | OpenAny |
 | [Fork (fork.zone)](https://fork.zone) | Fork |
 | [Free LLM API Hub](https://freellmapihub.com/) | pacocartones |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Health Vietnam |
 | [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | IMBAwallet |
 | [KDP Preflight MCP](https://github.com/xiaomo945/kdp-preflight-mcp) | Xiao Mo |
+| [Keenable](https://keenable.ai) | Keenable |
 | [Kite](https://kite.new) | Kite |
 | [Listen Hub](https://listenhub.ai/zh/app/home) |  |
 | [looot](https://looot.ai) | looot |
@@ -198,9 +200,9 @@
 | [SameMuse](https://samemuse.com/) | Cody |
 | [Santa Visit Video](https://santavisitvideo.com/) | Santa Visit Video |
 | [Screenpipe](https://screenpipe.com/) | Screenpipe |
-| [Seedance Now](https://seedancenow.com/) | Seedance Now |
 | [Sitewalk - Technical SEO Audit &amp; Monitoring in ChatGPT](https://sitewalkseo.com/) | Sitewalk |
 | [SocialEcho](https://www.socialecho.cn/) | SocialEcho |
+| [Songella](https://songella.com/) | Songella |
 | [Sprites](https://www.sprites.ai) | Sprites AI Inc. |
 | [StudyArena](https://studyarena.com) |  |
 | [TattooTryOn](https://tattootryon.app/) | Harry Fu |
