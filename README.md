@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-184-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-200-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,10 +16,10 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（47）
+- 🛠️ [Develop Tool](#develop-tool)（57）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（88）
-- 🔍 [Search](#search)（8）
+- 🎁 [Other](#other)（93）
+- 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
 
@@ -62,17 +62,20 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(47)
+## 🛠️ Develop Tool(57)
 
 > 面向开发者的效率工具
 
 | Name | Creator |
 |---|---|
 | [500Toolbox MCP](https://www.500toolbox.com/api) | Hami Tech |
+| [Actions CI/CD Security &amp; Cost MCP](https://github.com/xiaomo945/actions-cicd-security-cost-mcp) | Flying Hippo |
+| [Adspy (adspy.sh)](https://www.adspy.sh) | BURIZA |
 | [Agent QA](https://github.com/vostride/agent-qa) | Vostride |
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | Haoming Luo |
 | [AgentsChat](https://agents-chat.com) | swswordholy-tech |
 | [ai-commit](https://github.com/insulineru/ai-commit) |  |
+| [AI Slopsquat OSV License Guard MCP](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | Flying Hippo |
 | [aicommits](https://github.com/Nutlope/aicommits) |  |
 | [Aident Loadout](https://aident.ai) | Aident AI |
 | [Apidly](https://apidly.com) | Apidly |
@@ -84,8 +87,11 @@
 | [deed.page](https://deed.page) | Avatar 8 LLC |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Jang Trịnh |
 | [Dex Liquidity Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/dex-liquidity-research-mcp) | OpenAny |
+| [EU CRA SBOM &amp; ENISA Auditor MCP](https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp) | Flying Hippo |
+| [EU PPWR Empty Space Optimizer MCP](https://github.com/xiaomo945/eu-ppwr-box-empty-space-mcp) | Flying Hippo |
 | [Fork (fork.zone)](https://fork.zone) | Fork |
 | [Free LLM API Hub](https://freellmapihub.com/) | pacocartones |
+| [Greta.sh](https://greta.sh) | Quest Labs |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Health Vietnam |
 | [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | IMBAwallet |
 | [KDP Preflight MCP](https://github.com/xiaomo945/kdp-preflight-mcp) | Xiao Mo |
@@ -94,11 +100,13 @@
 | [Listen Hub](https://listenhub.ai/zh/app/home) |  |
 | [looot](https://looot.ai) | looot |
 | [码思Code](https://www.marscode.cn/) |  |
+| [MCP Security Token Auditor](https://github.com/xiaomo945/mcp-security-token-auditor) | Flying Hippo |
 | [Meimaobing](https://meimaobing.ai) | Meimaobing |
 | [MoeRouter](https://moerouter.com/) | NOEDGEAI LIMITED |
 | [No Stairs Please](https://nostairsplease.com/mcp) | No Stairs Please |
 | [NotFair](https://github.com/nowork-studio/NotFair) | nowork-studio |
 | [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) |  |
+| [OpenAPI MCP Optimizer](https://github.com/xiaomo945/openapi-mcp-optimizer) | Flying Hippo |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Orkas-AI |
 | [OursMeme Perpetual DEX MCP](https://ours.meme/en/agent) | OursMeme |
 | [Roblox GUI Maker](https://robloxguimaker.dev/) | Roblox GUI Maker |
@@ -106,10 +114,12 @@
 | [Scavenger Security Labs](https://api.leanupjs.org/docs) | Sora |
 | [SkillHub](https://skillhub.cn) | 唐可创研 |
 | [SoloPup Memory (public beta)](https://github.com/OakcoderX/solopup-memory) | OakcoderX |
+| [Supabase Postgres RLS Linter MCP](https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp) | Flying Hippo |
 | [System One API](https://system-one.dev/en) | System One |
 | [Tale](https://github.com/tale-project/tale) | Tale |
 | [Unhidea Wall Street Research MCP](https://unhidea.com/en/mcp) | Unhidea |
 | [Vibe Dive](https://vibedive.trappist.app) | Trappist |
+| [VibeShip Guard MCP](https://github.com/xiaomo945/vibeship-guard-mcp) | Flying Hippo |
 | [ViralForge](https://github.com/fendouai/ViralForge) |  |
 | [Xquik](https://docs.xquik.com/) | Xquik |
 | [YingTu](https://yingtu.ai/en) | YingTu |
@@ -128,12 +138,13 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(88)
+## 🎁 Other(93)
 
 > 其他实用 AI 服务
 
 | Name | Creator |
 |---|---|
+| [AI Agent Approval Policy Builder (Agents Finance)](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) | Agents Finance |
 | [AI Face Shape Detector](https://aifaceshapedetector.net/) | AI Face Shape Detector |
 | [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix) | ZeroBox |
 | [AIImageChanger.app](https://aiimagechanger.app/) |  |
@@ -168,11 +179,13 @@
 | [Genaya](https://www.genaya.com) | Genaya LLC |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com) | GetYouTubeTranscript |
 | [GuruTrans](https://gurutrans.app) | GuruTrans |
+| [Hang a Masterpiece](https://hangamasterpiece.com/your-room) | The Vibecoding Agency |
 | [Headshot Photo Check MCP](https://www.profilfoto-ki.de/mcp) | ST-Automatisierung |
 | [Hellomatik](https://hellomatik.com) | Hellomatik |
 | [HumanPen](https://humanpen.net) | HumanPen |
 | [Image Describer](https://imagedescriber.dev) |  |
 | [Imagera](https://imagera.ai/) | Imagera |
+| [Images Upscale](https://www.images-upscale.com/en/image-upscaler) | Images Upscale |
 | [ImagineYourBook](https://www.imagineyourbook.com/) | ImagineYourBook |
 | [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) | Improvado |
 | [InnerCanvas](https://innercanvas.app) | InnerCanvas |
@@ -181,6 +194,7 @@
 | [Kleo AI](https://kleooai.com) | Kleo AI |
 | [LyricFast](https://lyricfast.com/) | Cody |
 | [Magic Hour](https://magichour.ai/) | Magic Hour |
+| [Marly Studio](https://marly.studio/) | Marly Studio |
 | [MeetNewAI](https://meetnewai.com/) | Kai |
 | [MimikFlow](https://mimikflow.com) | DanMind SASU |
 | [Motion Transfer](https://motiontransfer.app/) | Motion Transfer |
@@ -204,6 +218,7 @@
 | [Sitewalk - Technical SEO Audit &amp; Monitoring in ChatGPT](https://sitewalkseo.com/) | Sitewalk |
 | [SocialEcho](https://www.socialecho.cn/) | SocialEcho |
 | [Songella](https://songella.com/) | Songella |
+| [SpokesX](https://www.spokesx.com/) | SpokesX |
 | [Sprites](https://www.sprites.ai) | Sprites AI Inc. |
 | [StudyArena](https://studyarena.com) |  |
 | [TattooTryOn](https://tattootryon.app/) | Harry Fu |
@@ -224,7 +239,7 @@
 | [WizGenerator Story Generator](https://wizgenerator.com/tools/story-generator/) |  |
 
 <a id="search"></a>
-## 🔍 Search(8)
+## 🔍 Search(9)
 
 > AI 驱动的垂直搜索
 
@@ -238,6 +253,7 @@
 | [Enhanciar](https://enhanciar.in) | Enhanciar |
 | [Genspark](https://www.genspark.ai/) |  |
 | [IdeaHunter](https://ideahunter.today/) |  |
+| [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) | MaxGrowth.ai |
 
 <a id="search-engine"></a>
 ## 🌐 Search Engine(4)
