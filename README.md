@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-201-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-211-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（58）
+- 🛠️ [Develop Tool](#develop-tool)（68）
 - 🏠 [Local](#local)（3）
 - 🎁 [Other](#other)（93）
 - 🔍 [Search](#search)（9）
@@ -62,7 +62,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(58)
+## 🛠️ Develop Tool(68)
 
 > 面向开发者的效率工具
 
@@ -87,8 +87,14 @@
 | [deed.page](https://deed.page) | Avatar 8 LLC |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Jang Trịnh |
 | [Dex Liquidity Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/dex-liquidity-research-mcp) | OpenAny |
+| [EAA WCAG 2.2 Anti-Overlay Source Linter](https://github.com/xiaomo945/eaa-wcag-source-linter) | Flying Hippo |
+| [Edge Storefront WCAG &amp; Orphan ScriptTag Auditor](https://github.com/xiaomo945/edge-storefront-wcag-scripttag-auditor) | Flying Hippo |
+| [EU CBAM Definitive XML MCP](https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp) | TryOurAITools |
 | [EU CRA SBOM &amp; ENISA Auditor MCP](https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp) | Flying Hippo |
+| [EU Data Act Portability MCP](https://github.com/xiaomo945/eu-data-act-portability-mcp) | TryOurAITools |
+| [EU DORA RoI Validator MCP](https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp) | Flying Hippo |
 | [EU PPWR Empty Space Optimizer MCP](https://github.com/xiaomo945/eu-ppwr-box-empty-space-mcp) | Flying Hippo |
+| [2027 EU Trade Preflight API &amp; MCP](https://github.com/xiaomo945/eu-trade-preflight-api) | Flying Hippo |
 | [Fork (fork.zone)](https://fork.zone) | Fork |
 | [Free LLM API Hub](https://freellmapihub.com/) | pacocartones |
 | [Greta.sh](https://greta.sh) | Quest Labs |
@@ -110,6 +116,7 @@
 | [OpenAPI MCP Optimizer](https://github.com/xiaomo945/openapi-mcp-optimizer) | Flying Hippo |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Orkas-AI |
 | [OursMeme Perpetual DEX MCP](https://ours.meme/en/agent) | OursMeme |
+| [PCI DSS Script Inventory MCP](https://github.com/xiaomo945/pci-dss-script-inventory-mcp) | Flying Hippo |
 | [Roblox GUI Maker](https://robloxguimaker.dev/) | Roblox GUI Maker |
 | [Sandscale](https://sandscale.dev) | Sandscale |
 | [Scavenger Security Labs](https://api.leanupjs.org/docs) | Sora |
@@ -119,6 +126,9 @@
 | [System One API](https://system-one.dev/en) | System One |
 | [Tale](https://github.com/tale-project/tale) | Tale |
 | [Unhidea Wall Street Research MCP](https://unhidea.com/en/mcp) | Unhidea |
+| [US Compliance Validator MCP](https://github.com/xiaomo945/us-compliance-validator-mcp) | Flying Hippo |
+| [AI Token &amp; API Cost Calculator](https://useaitools.me/tools/ai-token-api-cost-calculator/) | UseAITools |
+| [B2B GEO &amp; AI Search ROI Calculator](https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/) | UseAITools |
 | [Vibe Dive](https://vibedive.trappist.app) | Trappist |
 | [VibeShip Guard MCP](https://github.com/xiaomo945/vibeship-guard-mcp) | Flying Hippo |
 | [ViralForge](https://github.com/fendouai/ViralForge) |  |
