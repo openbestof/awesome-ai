@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-200-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-201-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（57）
+- 🛠️ [Develop Tool](#develop-tool)（58）
 - 🏠 [Local](#local)（3）
 - 🎁 [Other](#other)（93）
 - 🔍 [Search](#search)（9）
@@ -62,7 +62,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(57)
+## 🛠️ Develop Tool(58)
 
 > 面向开发者的效率工具
 
@@ -94,6 +94,7 @@
 | [Greta.sh](https://greta.sh) | Quest Labs |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Health Vietnam |
 | [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | IMBAwallet |
+| [KDP &amp; AI-GEO Preflight Micro-API](https://github.com/xiaomo945/kdp-geo-micro-api) | Flying Hippo |
 | [KDP Preflight MCP](https://github.com/xiaomo945/kdp-preflight-mcp) | Xiao Mo |
 | [Keenable](https://keenable.ai) | Keenable |
 | [Kite](https://kite.new) | Kite |
