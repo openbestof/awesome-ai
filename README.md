@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-211-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-217-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,9 +16,9 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（68）
+- 🛠️ [Develop Tool](#develop-tool)（73）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（93）
+- 🎁 [Other](#other)（94）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -62,7 +62,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(68)
+## 🛠️ Develop Tool(73)
 
 > 面向开发者的效率工具
 
@@ -72,6 +72,7 @@
 | [Actions CI/CD Security &amp; Cost MCP](https://github.com/xiaomo945/actions-cicd-security-cost-mcp) | Flying Hippo |
 | [Adspy (adspy.sh)](https://www.adspy.sh) | BURIZA |
 | [Agent QA](https://github.com/vostride/agent-qa) | Vostride |
+| [agentest](https://github.com/srpadmanabhuni/agentest) | AiEnsured |
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | Haoming Luo |
 | [AgentsChat](https://agents-chat.com) | swswordholy-tech |
 | [ai-commit](https://github.com/insulineru/ai-commit) |  |
@@ -102,6 +103,7 @@
 | [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | IMBAwallet |
 | [KDP &amp; AI-GEO Preflight Micro-API](https://github.com/xiaomo945/kdp-geo-micro-api) | Flying Hippo |
 | [KDP Preflight MCP](https://github.com/xiaomo945/kdp-preflight-mcp) | Xiao Mo |
+| [KDP Cover Spine &amp; PDF Bleed Calculator](https://github.com/xiaomo945/kdp-spine-calculator) | UseAITools |
 | [Keenable](https://keenable.ai) | Keenable |
 | [Kite](https://kite.new) | Kite |
 | [Listen Hub](https://listenhub.ai/zh/app/home) |  |
@@ -113,6 +115,7 @@
 | [No Stairs Please](https://nostairsplease.com/mcp) | No Stairs Please |
 | [NotFair](https://github.com/nowork-studio/NotFair) | nowork-studio |
 | [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) |  |
+| [OpenAPI to MCP &amp; Prompt Cache Linter](https://github.com/xiaomo945/openapi-mcp-minifier-ide) | Flying Hippo |
 | [OpenAPI MCP Optimizer](https://github.com/xiaomo945/openapi-mcp-optimizer) | Flying Hippo |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Orkas-AI |
 | [OursMeme Perpetual DEX MCP](https://ours.meme/en/agent) | OursMeme |
@@ -121,6 +124,7 @@
 | [Sandscale](https://sandscale.dev) | Sandscale |
 | [Scavenger Security Labs](https://api.leanupjs.org/docs) | Sora |
 | [SkillHub](https://skillhub.cn) | 唐可创研 |
+| [SlopSquat &amp; CI/CD Guard](https://github.com/xiaomo945/slopsquat-cicd-guard) | Flying Hippo |
 | [SoloPup Memory (public beta)](https://github.com/OakcoderX/solopup-memory) | OakcoderX |
 | [Supabase Postgres RLS Linter MCP](https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp) | Flying Hippo |
 | [System One API](https://system-one.dev/en) | System One |
@@ -129,6 +133,7 @@
 | [US Compliance Validator MCP](https://github.com/xiaomo945/us-compliance-validator-mcp) | Flying Hippo |
 | [AI Token &amp; API Cost Calculator](https://useaitools.me/tools/ai-token-api-cost-calculator/) | UseAITools |
 | [B2B GEO &amp; AI Search ROI Calculator](https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/) | UseAITools |
+| [UseAITools LLMs.txt &amp; GEO Generator](https://github.com/xiaomo945/useaitools-llms-txt-geo) | UseAITools |
 | [Vibe Dive](https://vibedive.trappist.app) | Trappist |
 | [VibeShip Guard MCP](https://github.com/xiaomo945/vibeship-guard-mcp) | Flying Hippo |
 | [ViralForge](https://github.com/fendouai/ViralForge) |  |
@@ -149,7 +154,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(93)
+## 🎁 Other(94)
 
 > 其他实用 AI 服务
 
@@ -174,6 +179,7 @@
 | [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) | Prax9 |
 | [Cloud Alter Ego](https://cloudalterego.cafeboon.com) | Cafe Boon |
 | [CookLLM](https://cookllm.com/en/jobs/match) | Harry Fu |
+| [CorpusIQ](https://www.corpusiq.io/) | CorpusIQ |
 | [CoverNice](https://covernice.com) | CoverNice |
 | [扣子](https://www.coze.cn/) |  |
 | [Cyanvid](https://cyanvid.com/) | Cyanvid |
