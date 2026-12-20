@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-219-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-220-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（74）
+- 🛠️ [Develop Tool](#develop-tool)（75）
 - 🏠 [Local](#local)（3）
 - 🎁 [Other](#other)（95）
 - 🔍 [Search](#search)（9）
@@ -62,7 +62,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(74)
+## 🛠️ Develop Tool(75)
 
 > 面向开发者的效率工具
 
@@ -77,6 +77,7 @@
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | Haoming Luo |
 | [AgentsChat](https://agents-chat.com) | swswordholy-tech |
 | [ai-commit](https://github.com/insulineru/ai-commit) |  |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | ai-dashboad |
 | [AI Slopsquat OSV License Guard MCP](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | Flying Hippo |
 | [aicommits](https://github.com/Nutlope/aicommits) |  |
 | [Aident Loadout](https://aident.ai) | Aident AI |
