@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-220-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-221-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -18,7 +18,7 @@
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
 - 🛠️ [Develop Tool](#develop-tool)（75）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（95）
+- 🎁 [Other](#other)（96）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -156,7 +156,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(95)
+## 🎁 Other(96)
 
 > 其他实用 AI 服务
 
@@ -227,6 +227,7 @@
 | [Prompt Generator](https://trypromptgenerator.com) | Nick Launches |
 | [Pulse](https://pulsecorp.co) | Pulse |
 | [QuestionPunk](https://www.questionpunk.com/) | QuestionPunk |
+| [ReadHandwriting](https://readhandwriting.com/) | Avrin Kong |
 | [ReelAI](https://tryreelai.com/) |  |
 | [RefVid](https://refvid.com/) | RefVid |
 | [RemakeThat](https://remakethat.com/) | RemakeThat |
