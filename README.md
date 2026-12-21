@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-221-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-231-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,9 +16,9 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（75）
+- 🛠️ [Develop Tool](#develop-tool)（81）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（96）
+- 🎁 [Other](#other)（100）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -62,7 +62,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(75)
+## 🛠️ Develop Tool(81)
 
 > 面向开发者的效率工具
 
@@ -76,6 +76,7 @@
 | [agentest](https://github.com/srpadmanabhuni/agentest) | AiEnsured |
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | Haoming Luo |
 | [AgentsChat](https://agents-chat.com) | swswordholy-tech |
+| [Agnost AI](https://agnost.ai) | Agnost AI |
 | [ai-commit](https://github.com/insulineru/ai-commit) |  |
 | [ai-panel](https://github.com/ai-dashboad/ai-panel) | ai-dashboad |
 | [AI Slopsquat OSV License Guard MCP](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | Flying Hippo |
@@ -125,14 +126,19 @@
 | [Roblox GUI Maker](https://robloxguimaker.dev/) | Roblox GUI Maker |
 | [Sandscale](https://sandscale.dev) | Sandscale |
 | [Scavenger Security Labs](https://api.leanupjs.org/docs) | Sora |
+| [Seele AI](https://www.seeles.ai/) |  |
 | [SkillHub](https://skillhub.cn) | 唐可创研 |
 | [SlopSquat &amp; CI/CD Guard](https://github.com/xiaomo945/slopsquat-cicd-guard) | Flying Hippo |
 | [SoloPup Memory (public beta)](https://github.com/OakcoderX/solopup-memory) | OakcoderX |
 | [Supabase Postgres RLS Linter MCP](https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp) | Flying Hippo |
 | [System One API](https://system-one.dev/en) | System One |
 | [Tale](https://github.com/tale-project/tale) | Tale |
+| [BookClean QBO &amp; Dext OCR Auditor](https://tryouraitools.com/tools/bookclean-qbo-auditor/) | TryOurAITools |
+| [EUDRGeo Local EUDR GeoJSON Validator](https://tryouraitools.com/tools/eu-eudr-geojson-validator/) | TryOurAITools |
 | [Unhidea Wall Street Research MCP](https://unhidea.com/en/mcp) | Unhidea |
 | [US Compliance Validator MCP](https://github.com/xiaomo945/us-compliance-validator-mcp) | Flying Hippo |
+| [AI Newsletter Writer &amp; CTR Grader](https://useaitools.me/tools/ai-newsletter-writer/) | UseAITools |
+| [AI Prompt Optimizer &amp; Framework Builder](https://useaitools.me/tools/ai-prompt-optimizer/) | UseAITools |
 | [AI Token &amp; API Cost Calculator](https://useaitools.me/tools/ai-token-api-cost-calculator/) | UseAITools |
 | [B2B GEO &amp; AI Search ROI Calculator](https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/) | UseAITools |
 | [UseAITools LLMs.txt &amp; GEO Generator](https://github.com/xiaomo945/useaitools-llms-txt-geo) | UseAITools |
@@ -156,7 +162,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(96)
+## 🎁 Other(100)
 
 > 其他实用 AI 服务
 
@@ -179,6 +185,7 @@
 | [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) | Azeem Kafridi |
 | [Car Listing Check MCP](https://aicarvideo.com/mcp/) | ST-Automatisierung |
 | [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) | Prax9 |
+| [ClipReap](https://freeaiclipper.com/) | ClipReap |
 | [Cloud Alter Ego](https://cloudalterego.cafeboon.com) | Cafe Boon |
 | [CookLLM](https://cookllm.com/en/jobs/match) | Harry Fu |
 | [CorpusIQ](https://www.corpusiq.io/) | CorpusIQ |
@@ -211,6 +218,8 @@
 | [kdpbook.io](https://kdpbook.io) | Arsène Huot |
 | [Klarr](https://www.klarr.net/en) | EDIREF |
 | [Kleo AI](https://kleooai.com) | Kleo AI |
+| [LinkedCamp MCP](https://docs.linkedcamp.com/mcp/overview) | LinkedCamp |
+| [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) | Lynote AI |
 | [LyricFast](https://lyricfast.com/) | Cody |
 | [Magic Hour](https://magichour.ai/) | Magic Hour |
 | [Marly Studio](https://marly.studio/) | Marly Studio |
@@ -221,6 +230,7 @@
 | [Mubert](https://mubert.ai) | Mubert |
 | [NeuPortal](https://neuportal.ai) | NeuPortal |
 | [NeverApply](https://neverapply.co) |  |
+| [Nexior](https://github.com/AceDataCloud/Nexior) | Ace Data Cloud |
 | [objekto.io](https://objekto.io/en) | Arsène Huot |
 | [Pepys Transcribe](https://pepys.co/) | Pepys |
 | [pitchboom.io](https://pitchboom.io) | Arsène Huot |
