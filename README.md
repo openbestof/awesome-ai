@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-231-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-237-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,9 +16,9 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（81）
+- 🛠️ [Develop Tool](#develop-tool)（86）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（100）
+- 🎁 [Other](#other)（101）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -62,7 +62,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(81)
+## 🛠️ Develop Tool(86)
 
 > 面向开发者的效率工具
 
@@ -135,11 +135,16 @@
 | [Tale](https://github.com/tale-project/tale) | Tale |
 | [BookClean QBO &amp; Dext OCR Auditor](https://tryouraitools.com/tools/bookclean-qbo-auditor/) | TryOurAITools |
 | [EUDRGeo Local EUDR GeoJSON Validator](https://tryouraitools.com/tools/eu-eudr-geojson-validator/) | TryOurAITools |
+| [HIPAA 837P/837I &amp; 835 ERA Scrubber](https://tryouraitools.com/tools/hipaa-837-scrubber/) | TryOurAITools |
+| [IOLTA 3-Way Trust Reconciler](https://tryouraitools.com/tools/iolta-trust-reconciler/) | TryOurAITools |
+| [US 51-State Sales Tax Nexus Auditor](https://tryouraitools.com/tools/us-sales-tax-nexus-auditor/) | TryOurAITools |
 | [Unhidea Wall Street Research MCP](https://unhidea.com/en/mcp) | Unhidea |
 | [US Compliance Validator MCP](https://github.com/xiaomo945/us-compliance-validator-mcp) | Flying Hippo |
+| [AI Agent Token Burn Calculator](https://useaitools.me/tools/ai-agent-token-burn-calculator/) | UseAITools |
 | [AI Newsletter Writer &amp; CTR Grader](https://useaitools.me/tools/ai-newsletter-writer/) | UseAITools |
 | [AI Prompt Optimizer &amp; Framework Builder](https://useaitools.me/tools/ai-prompt-optimizer/) | UseAITools |
 | [AI Token &amp; API Cost Calculator](https://useaitools.me/tools/ai-token-api-cost-calculator/) | UseAITools |
+| [B2B AI Agent FinOps TCO Calculator](https://useaitools.me/tools/b2b-ai-agent-finops-tco-calculator/) | UseAITools |
 | [B2B GEO &amp; AI Search ROI Calculator](https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/) | UseAITools |
 | [UseAITools LLMs.txt &amp; GEO Generator](https://github.com/xiaomo945/useaitools-llms-txt-geo) | UseAITools |
 | [Vibe Dive](https://vibedive.trappist.app) | Trappist |
@@ -162,7 +167,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(100)
+## 🎁 Other(101)
 
 > 其他实用 AI 服务
 
@@ -246,6 +251,7 @@
 | [SameMuse](https://samemuse.com/) | Cody |
 | [Santa Visit Video](https://santavisitvideo.com/) | Santa Visit Video |
 | [Screenpipe](https://screenpipe.com/) | Screenpipe |
+| [Seonix](https://seonix.ai) | Seonix |
 | [Sitewalk - Technical SEO Audit &amp; Monitoring in ChatGPT](https://sitewalkseo.com/) | Sitewalk |
 | [SocialEcho](https://www.socialecho.cn/) | SocialEcho |
 | [Songella](https://songella.com/) | Songella |
