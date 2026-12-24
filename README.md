@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-237-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-250-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -15,10 +15,10 @@
 
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
-- 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（86）
-- 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（101）
+- 🧑‍💻 [CodeAssistant](#codeassistant)（7）
+- 🛠️ [Develop Tool](#develop-tool)（93）
+- 🏠 [Local](#local)（6）
+- 🎁 [Other](#other)（103）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -48,7 +48,7 @@
 | [跃问](https://yuewen.cn/chats/) | 阶跃星辰 |
 
 <a id="codeassistant"></a>
-## 🧑‍💻 CodeAssistant(6)
+## 🧑‍💻 CodeAssistant(7)
 
 > AI 编程助手与代码补全
 
@@ -58,11 +58,12 @@
 | [Copilot](https://github.com/features/copilot) | GitHub |
 | [Imagera Code](https://imagera.ai/code) | Imagera |
 | [Orbi](https://orbi.build/?ref=dir-linuxsuren) | orbi-build |
+| [PzzaCode](https://code.pzza.works) | pzzaworks |
 | [腾讯云 AI 代码助手](https://cloud.tencent.com/product/acc) | Tencent |
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(86)
+## 🛠️ Develop Tool(93)
 
 > 面向开发者的效率工具
 
@@ -78,11 +79,13 @@
 | [AgentsChat](https://agents-chat.com) | swswordholy-tech |
 | [Agnost AI](https://agnost.ai) | Agnost AI |
 | [ai-commit](https://github.com/insulineru/ai-commit) |  |
+| [AI Fusion One](https://theaiworldnetwork.com) | All AI LLC |
 | [ai-panel](https://github.com/ai-dashboad/ai-panel) | ai-dashboad |
 | [AI Slopsquat OSV License Guard MCP](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | Flying Hippo |
 | [aicommits](https://github.com/Nutlope/aicommits) |  |
 | [Aident Loadout](https://aident.ai) | Aident AI |
 | [Apidly](https://apidly.com) | Apidly |
+| [Astreus](https://astreus.pzza.works) | Astreus AI |
 | [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) | AutoCat |
 | [Better Agent](https://github.com/ofekron/better-agent) |  |
 | [CloudGPU](https://cloudgpu.app) | CloudGPU |
@@ -99,10 +102,12 @@
 | [EU DORA RoI Validator MCP](https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp) | Flying Hippo |
 | [EU PPWR Empty Space Optimizer MCP](https://github.com/xiaomo945/eu-ppwr-box-empty-space-mcp) | Flying Hippo |
 | [2027 EU Trade Preflight API &amp; MCP](https://github.com/xiaomo945/eu-trade-preflight-api) | Flying Hippo |
+| [Forgetless](https://forgetless.pzza.works) | pzzaworks |
 | [Fork (fork.zone)](https://fork.zone) | Fork |
 | [Free LLM API Hub](https://freellmapihub.com/) | pacocartones |
 | [Greta.sh](https://greta.sh) | Quest Labs |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Health Vietnam |
+| [Hopscotch](https://hopscotchlabs.ai) | Hopscotch Labs |
 | [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | IMBAwallet |
 | [KDP &amp; AI-GEO Preflight Micro-API](https://github.com/xiaomo945/kdp-geo-micro-api) | Flying Hippo |
 | [KDP Preflight MCP](https://github.com/xiaomo945/kdp-preflight-mcp) | Xiao Mo |
@@ -134,10 +139,13 @@
 | [System One API](https://system-one.dev/en) | System One |
 | [Tale](https://github.com/tale-project/tale) | Tale |
 | [BookClean QBO &amp; Dext OCR Auditor](https://tryouraitools.com/tools/bookclean-qbo-auditor/) | TryOurAITools |
+| [2027 EU GPSR Product Safety Compliance Checker](https://tryouraitools.com/tools/eu-gpsr-compliance-checker/) | TryOurAITools |
 | [EUDRGeo Local EUDR GeoJSON Validator](https://tryouraitools.com/tools/eu-eudr-geojson-validator/) | TryOurAITools |
+| [Freelance Contract Red-Flag Checker](https://tryouraitools.com/tools/freelance-contract-red-flag-checker/) | TryOurAITools |
 | [HIPAA 837P/837I &amp; 835 ERA Scrubber](https://tryouraitools.com/tools/hipaa-837-scrubber/) | TryOurAITools |
 | [IOLTA 3-Way Trust Reconciler](https://tryouraitools.com/tools/iolta-trust-reconciler/) | TryOurAITools |
 | [US 51-State Sales Tax Nexus Auditor](https://tryouraitools.com/tools/us-sales-tax-nexus-auditor/) | TryOurAITools |
+| [2027 US State Privacy Threshold Calculator](https://tryouraitools.com/tools/us-state-privacy-threshold-2027/) | TryOurAITools |
 | [Unhidea Wall Street Research MCP](https://unhidea.com/en/mcp) | Unhidea |
 | [US Compliance Validator MCP](https://github.com/xiaomo945/us-compliance-validator-mcp) | Flying Hippo |
 | [AI Agent Token Burn Calculator](https://useaitools.me/tools/ai-agent-token-burn-calculator/) | UseAITools |
@@ -156,18 +164,21 @@
 | [YYLO](https://github.com/yylo-dev/yylo) | yylo-dev |
 
 <a id="local"></a>
-## 🏠 Local(3)
+## 🏠 Local(6)
 
 > 本地部署与私有化运行
 
 | Name | Creator |
 |---|---|
+| [CanIRunLocal](https://canirunlocal.si) | OnDevice Labs |
 | [ClapClip Transcript](https://www.clapclip.net/transcript) | ClapClip |
+| [Cue by Sophon](https://heycue.io) | Sophon LLC |
+| [Cue Office](https://cueoffice.ai) | Sophon LLC |
 | [Ollama](https://github.com/ollama/ollama) | Unknown |
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(101)
+## 🎁 Other(103)
 
 > 其他实用 AI 服务
 
@@ -177,6 +188,7 @@
 | [AI Face Shape Detector](https://aifaceshapedetector.net/) | AI Face Shape Detector |
 | [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix) | ZeroBox |
 | [AIImageChanger.app](https://aiimagechanger.app/) |  |
+| [AllAITools.app](https://allaitools.app) | AllAITools |
 | [AlphaOSINT Google AI Overview MCP for AI agents](https://apify.com/johnvc/google-ai-overview-api) | AlphaOSINT |
 | [AlphaOSINT Google Jobs](https://apify.com/johnvc/google-jobs-scraper) | AlphaOSINT |
 | [AlphaOSINT YouTube Transcripts](https://apify.com/johnvc/youtubetranscripts) | AlphaOSINT |
@@ -237,6 +249,7 @@
 | [NeverApply](https://neverapply.co) |  |
 | [Nexior](https://github.com/AceDataCloud/Nexior) | Ace Data Cloud |
 | [objekto.io](https://objekto.io/en) | Arsène Huot |
+| [PDF AI by Sophon](https://sophoninc.com/pdf-ai) | Sophon LLC |
 | [Pepys Transcribe](https://pepys.co/) | Pepys |
 | [pitchboom.io](https://pitchboom.io) | Arsène Huot |
 | [Prompt Generator](https://trypromptgenerator.com) | Nick Launches |
