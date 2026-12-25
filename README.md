@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-253-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-254-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（94）
+- 🛠️ [Develop Tool](#develop-tool)（95）
 - 🏠 [Local](#local)（6）
 - 🎁 [Other](#other)（105）
 - 🔍 [Search](#search)（9）
@@ -63,7 +63,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(94)
+## 🛠️ Develop Tool(95)
 
 > 面向开发者的效率工具
 
@@ -119,6 +119,7 @@
 | [码思Code](https://www.marscode.cn/) |  |
 | [MCP Security Token Auditor](https://github.com/xiaomo945/mcp-security-token-auditor) | Flying Hippo |
 | [Meimaobing](https://meimaobing.ai) | Meimaobing |
+| [Memory Cloud](https://www.memcloud.app) | DomiAi2026 |
 | [MoeRouter](https://moerouter.com/) | NOEDGEAI LIMITED |
 | [No Stairs Please](https://nostairsplease.com/mcp) | No Stairs Please |
 | [NotFair](https://github.com/nowork-studio/NotFair) | nowork-studio |
