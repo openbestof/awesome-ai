@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-250-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-251-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -18,7 +18,7 @@
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
 - 🛠️ [Develop Tool](#develop-tool)（93）
 - 🏠 [Local](#local)（6）
-- 🎁 [Other](#other)（103）
+- 🎁 [Other](#other)（104）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -178,7 +178,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(103)
+## 🎁 Other(104)
 
 > 其他实用 AI 服务
 
@@ -249,6 +249,7 @@
 | [NeverApply](https://neverapply.co) |  |
 | [Nexior](https://github.com/AceDataCloud/Nexior) | Ace Data Cloud |
 | [objekto.io](https://objekto.io/en) | Arsène Huot |
+| [OfferWoo](https://offerwoo.com/en/) | OfferWoo |
 | [PDF AI by Sophon](https://sophoninc.com/pdf-ai) | Sophon LLC |
 | [Pepys Transcribe](https://pepys.co/) | Pepys |
 | [pitchboom.io](https://pitchboom.io) | Arsène Huot |
