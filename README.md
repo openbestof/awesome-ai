@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-252-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-253-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（93）
+- 🛠️ [Develop Tool](#develop-tool)（94）
 - 🏠 [Local](#local)（6）
 - 🎁 [Other](#other)（105）
 - 🔍 [Search](#search)（9）
@@ -63,7 +63,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(93)
+## 🛠️ Develop Tool(94)
 
 > 面向开发者的效率工具
 
@@ -127,6 +127,7 @@
 | [OpenAPI MCP Optimizer](https://github.com/xiaomo945/openapi-mcp-optimizer) | Flying Hippo |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Orkas-AI |
 | [OursMeme Perpetual DEX MCP](https://ours.meme/en/agent) | OursMeme |
+| [Oversia AI Notice](https://github.com/sentinel-governance/ai-notice) | Sentinel Governance Ltd |
 | [PCI DSS Script Inventory MCP](https://github.com/xiaomo945/pci-dss-script-inventory-mcp) | Flying Hippo |
 | [Roblox GUI Maker](https://robloxguimaker.dev/) | Roblox GUI Maker |
 | [Sandscale](https://sandscale.dev) | Sandscale |
