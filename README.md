@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-259-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-260-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -18,7 +18,7 @@
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
 - 🛠️ [Develop Tool](#develop-tool)（98）
 - 🏠 [Local](#local)（6）
-- 🎁 [Other](#other)（106）
+- 🎁 [Other](#other)（107）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -184,7 +184,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(106)
+## 🎁 Other(107)
 
 > 其他实用 AI 服务
 
@@ -247,6 +247,7 @@
 | [LyricFast](https://lyricfast.com/) | Cody |
 | [Magic Hour](https://magichour.ai/) | Magic Hour |
 | [Marly Studio](https://marly.studio/) | Marly Studio |
+| [Matlack](https://matlack.io/) |  |
 | [MeetNewAI](https://meetnewai.com/) | Kai |
 | [MimikFlow](https://mimikflow.com) | DanMind SASU |
 | [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) | Momentum Digital |
