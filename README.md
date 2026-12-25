@@ -7,25 +7,25 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-254-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-259-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
 </div>
 
 ## 目录
-- 💬 [Chatbot](#chatbot)（15）
+- 💬 [Chatbot](#chatbot)（16）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（95）
+- 🛠️ [Develop Tool](#develop-tool)（98）
 - 🏠 [Local](#local)（6）
-- 🎁 [Other](#other)（105）
+- 🎁 [Other](#other)（106）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
 
 
 <a id="chatbot"></a>
-## 💬 Chatbot(15)
+## 💬 Chatbot(16)
 
 > 对话式 AI 助手
 
@@ -39,6 +39,7 @@
 | [Honer AI](https://xoner4.github.io/) | HONER |
 | [Kimi](https://kimi.moonshot.cn/) |  |
 | [零一万物](https://platform.lingyiwanwu.com/playground) | 零一万物 |
+| [Seb AI](https://sebaioffical.lovable.app) | Seb AI Inc |
 | [TongYi](https://www.tongyi.com/) | AliYun |
 | [万知](https://www.wanzhi.com/) | 零一万物 |
 | [Whizi](https://whizi.io/) | Whizi |
@@ -63,7 +64,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(95)
+## 🛠️ Develop Tool(98)
 
 > 面向开发者的效率工具
 
@@ -84,6 +85,7 @@
 | [AI Slopsquat OSV License Guard MCP](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | Flying Hippo |
 | [aicommits](https://github.com/Nutlope/aicommits) |  |
 | [Aident Loadout](https://aident.ai) | Aident AI |
+| [All AI Data API](https://allai-api.allaihq.workers.dev/) | All AI LLC |
 | [Apidly](https://apidly.com) | Apidly |
 | [Astreus](https://astreus.pzza.works) | Astreus AI |
 | [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) | AutoCat |
@@ -120,6 +122,7 @@
 | [MCP Security Token Auditor](https://github.com/xiaomo945/mcp-security-token-auditor) | Flying Hippo |
 | [Meimaobing](https://meimaobing.ai) | Meimaobing |
 | [Memory Cloud](https://www.memcloud.app) | DomiAi2026 |
+| [MentionsAPI](https://mentionsapi.com) | MentionsAPI |
 | [MoeRouter](https://moerouter.com/) | NOEDGEAI LIMITED |
 | [No Stairs Please](https://nostairsplease.com/mcp) | No Stairs Please |
 | [NotFair](https://github.com/nowork-studio/NotFair) | nowork-studio |
@@ -130,6 +133,7 @@
 | [OursMeme Perpetual DEX MCP](https://ours.meme/en/agent) | OursMeme |
 | [Oversia AI Notice](https://github.com/sentinel-governance/ai-notice) | Sentinel Governance Ltd |
 | [PCI DSS Script Inventory MCP](https://github.com/xiaomo945/pci-dss-script-inventory-mcp) | Flying Hippo |
+| [RedactMint](https://redactmint.pages.dev) | Keplerrrrrrrr |
 | [Roblox GUI Maker](https://robloxguimaker.dev/) | Roblox GUI Maker |
 | [Sandscale](https://sandscale.dev) | Sandscale |
 | [Scavenger Security Labs](https://api.leanupjs.org/docs) | Sora |
@@ -180,7 +184,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(105)
+## 🎁 Other(106)
 
 > 其他实用 AI 服务
 
@@ -199,6 +203,7 @@
 | [artgen](https://artgen.net/en/tools/image-to-pixel-art) | artgen |
 | [Aurcue](https://www.aurcue.com) |  |
 | [Barz Studio](https://barzvideo.com/) | Armitage Labs OÜ |
+| [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) | Baywick |
 | [BeatMusic](https://beatmusic.ai) | BeatMusic |
 | [BeatMV](https://beatmv.ai) | BeatMV |
 | [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) | Azeem Kafridi |
